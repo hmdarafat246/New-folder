@@ -1,0 +1,98 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    background-color: #ddd;
+}
+/* Header Start */
+header{
+    width: 1500px;
+    background-color: black;
+    color: white;
+    display: flex;
+}
+.logo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 10px;
+    padding: 10px;
+
+}
+.navber{
+    display: flex;
+    padding-left: 200px 
+}
+.navber ul{
+    list-style: none;
+    margin-top: 2%;
+}
+.navber ul li{
+   background-color: #262626; 
+   width: 170px;
+   border: 1px solid #fff;
+   height: 50px;
+   line-height: 50px;
+   float: left;
+   color: white;
+   font-size: 16px;
+   font-weight: bold;
+   text-transform: uppercase;
+   position: relative;
+   text-align: center
+}
+.navber ul li a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.navber ul li:hover{
+    background-color: crimson;
+    transition: all ease-in 0.5s;
+}
+.navber ul ul{
+    display: none;
+}
+.navber ul li:hover > ul{
+    display: block;
+}
+/* Header End */
+
+/* footer Start */
+footer{
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    background-color:rgb(27, 25, 26) ;
+    width: 100%;
+    color: white;
+}
+.nam h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+}
+.text p{
+    width: 600px;
+    text-align: center;
+    margin: 0 auto;
+    position: relative;
+    top: -30px;
+
+}
+.icon i{
+    font-size: 45px;
+    position: relative;
+    top: -20px;
+    padding: 10px;
+}
+.copy{
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    line-height: 50px;
+    font-size: 25px;
+}
